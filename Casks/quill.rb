@@ -1,6 +1,6 @@
 cask "quill" do
-  version "0.4.11"
-  sha256 "dee6a8e41aebe5316332c80ff858972e331549fb11a32a8e30e6ec924d520480"
+  version "0.4.12"
+  sha256 "f6cef89e3c13b3ea108c7e553095cef301a00055bd206a468cda069d43ba689a"
 
   url "https://github.com/AaravKashyap12/quill/releases/download/v#{version}/Quill-macos-universal.dmg"
   name "Quill"
